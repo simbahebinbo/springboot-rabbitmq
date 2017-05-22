@@ -1,0 +1,2 @@
+# springboot_rabbitmq_multi
+springboot配置多个rabbitmq
